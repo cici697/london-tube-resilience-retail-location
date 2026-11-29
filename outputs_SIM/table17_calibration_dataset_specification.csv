@@ -1,0 +1,2 @@
+selected_model,number_of_origins,number_of_existing_destinations,number_of_candidate_destinations_excluded_from_calibration,candidate_destination_ids,number_of_calibration_observations,attractiveness_variable,cost_variable,deterrence_function,alpha_grid,beta_grid
+Production-constrained spatial interaction model,775,56,2,"E00011326, E00011710",43400,supermarket floorspace (area_m2),distance,negative exponential exp(-beta * d_ij),0.1 to 2.5,0.00005 to 0.00100

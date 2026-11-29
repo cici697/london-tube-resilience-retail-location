@@ -1,0 +1,5 @@
+size_assumption,candidate_label,candidate_id,candidate_area_m2,candidate_total_flow,candidate_market_share,mean_candidate_flow_per_origin,median_candidate_flow_per_origin,max_origin_capture,max_conservation_error
+maximum-size,A,E00011326,2800.0,2150.12,0.026675,2.7743,2.1548,25.7779,0.0
+maximum-size,B,E00011710,2800.0,1579.04,0.01959,2.0375,1.5928,16.8301,0.0
+minimum-size,A,E00011326,280.0,1370.26,0.017,1.7681,1.3723,16.414,0.0
+minimum-size,B,E00011710,280.0,1004.28,0.012459,1.2958,1.0127,10.6825,0.0

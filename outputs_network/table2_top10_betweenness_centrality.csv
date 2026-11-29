@@ -1,0 +1,11 @@
+rank,station,betweenness_centrality
+1,Stratford,0.297846
+2,Bank and Monument,0.290489
+3,Liverpool Street,0.270807
+4,King's Cross St. Pancras,0.255307
+5,Waterloo,0.243921
+6,Green Park,0.215835
+7,Euston,0.208324
+8,Westminster,0.203335
+9,Baker Street,0.191568
+10,Finchley Road,0.165085

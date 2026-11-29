@@ -1,0 +1,11 @@
+origin_station,destination_station,flows,length,line_name
+Bank and Monument,Waterloo,231733.0,2542.900106220589,Waterloo & City
+Waterloo,Westminster,202023.0,850.3425605036164,Jubilee
+Westminster,Green Park,163519.0,1423.7626043174773,Jubilee
+Liverpool Street,Stratford,160861.0,6698.344174469755,TfL Rail
+Bank and Monument,Liverpool Street,149812.0,841.4908818997314,Central
+Euston,King's Cross St. Pancras,148439.0,863.3535570426357,Victoria
+Green Park,Oxford Circus,129594.0,1010.5433995481907,Victoria
+Green Park,Victoria,126630.0,1209.575147197768,Victoria
+King's Cross St. Pancras,Highbury & Islington,124347.0,2581.808014236026,Victoria
+Green Park,Bond Street,123999.0,1148.8916498894873,Jubilee

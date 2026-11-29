@@ -1,0 +1,7 @@
+beta_multiplier,beta_value,size_case,A_total_flow,B_total_flow,A_minus_B,preferred_location
+0.75,3.75e-05,min_area,1352.4,1148.81,203.59,A
+0.75,3.75e-05,max_area,2122.52,1805.41,317.11,A
+1.0,5e-05,min_area,1359.03,1096.92,262.12,A
+1.0,5e-05,max_area,2132.8,1724.27,408.52,A
+1.5,7.5e-05,min_area,1370.26,1004.28,365.98,A
+1.5,7.5e-05,max_area,2150.12,1579.04,571.07,A

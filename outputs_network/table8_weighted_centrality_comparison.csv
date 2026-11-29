@@ -1,0 +1,11 @@
+rank,weighted_degree_station,weighted_degree_strength,weighted_betweenness_station,weighted_betweenness_scaled,weighted_closeness_station,weighted_closeness_scaled
+1,Bank and Monument,646117.0,Green Park,0.56391,Green Park,0.008223
+2,Green Park,594514.0,Bank and Monument,0.454248,Westminster,0.008206
+3,Waterloo,565266.0,Waterloo,0.394035,Waterloo,0.008194
+4,King's Cross St. Pancras,483073.0,Westminster,0.356103,Bank and Monument,0.008185
+5,Westminster,440181.0,Liverpool Street,0.345113,Oxford Circus,0.008165
+6,Liverpool Street,416469.0,Stratford,0.329223,Victoria,0.008147
+7,Euston,385776.0,Euston,0.284223,Bond Street,0.008137
+8,Stratford,369981.0,Victoria,0.260902,Liverpool Street,0.008128
+9,Victoria,338258.0,Oxford Circus,0.256203,Warren Street,0.008098
+10,Baker Street,304275.0,Bond Street,0.253421,Stratford,0.00807

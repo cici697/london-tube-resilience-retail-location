@@ -1,0 +1,11 @@
+rank,closed_origin_station,target_destination_station,candidate_station,euclidean_distance_m
+1,Bank and Monument,Waterloo,Cannon Street,221.41
+2,Bank and Monument,Waterloo,Mansion House,444.29
+3,Bank and Monument,Waterloo,Moorgate,669.04
+4,Bank and Monument,Waterloo,Liverpool Street,711.77
+5,Bank and Monument,Waterloo,Tower Hill,715.55
+6,Bank and Monument,Waterloo,St. Paul's,767.92
+7,Bank and Monument,Waterloo,London Bridge,806.8
+8,Bank and Monument,Waterloo,Aldgate,837.42
+9,Bank and Monument,Waterloo,Tower Gateway,914.4
+10,Bank and Monument,Waterloo,Blackfriars,1095.8

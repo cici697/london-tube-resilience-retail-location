@@ -1,0 +1,400 @@
+closed_origin_station,target_destination_station,candidate_station,euclidean_distance_m
+Bank and Monument,Waterloo,Cannon Street,221.41159639857588
+Bank and Monument,Waterloo,Mansion House,444.28644132364224
+Bank and Monument,Waterloo,Moorgate,669.0422507396622
+Bank and Monument,Waterloo,Liverpool Street,711.7695634282501
+Bank and Monument,Waterloo,Tower Hill,715.5523837289292
+Bank and Monument,Waterloo,St. Paul's,767.9167404837506
+Bank and Monument,Waterloo,London Bridge,806.7989949366607
+Bank and Monument,Waterloo,Aldgate,837.421438621439
+Bank and Monument,Waterloo,Tower Gateway,914.3975436060899
+Bank and Monument,Waterloo,Blackfriars,1095.8029925791122
+Bank and Monument,Waterloo,Aldgate East,1125.968616531551
+Bank and Monument,Waterloo,Barbican,1154.18752742082
+Bank and Monument,Waterloo,Borough,1297.7839965679248
+Bank and Monument,Waterloo,Farringdon,1428.1684948336715
+Bank and Monument,Waterloo,Shoreditch High Street,1467.7032734674765
+Bank and Monument,Waterloo,Old Street,1501.2475902649312
+Bank and Monument,Waterloo,Southwark,1525.3754022207647
+Bank and Monument,Waterloo,Temple,1835.4052227530558
+Bank and Monument,Waterloo,Chancery Lane,1842.5621207777574
+Bank and Monument,Waterloo,Whitechapel,2021.8762515846738
+Bank and Monument,Waterloo,Elephant & Castle,2075.8202786243937
+Bank and Monument,Waterloo,Shadwell,2140.875157157287
+Bank and Monument,Waterloo,Lambeth North,2272.6737911523046
+Bank and Monument,Waterloo,Bermondsey,2292.814647441613
+Bank and Monument,Waterloo,Hoxton,2300.1011982701652
+Bank and Monument,Waterloo,Wapping,2350.571022762333
+Bank and Monument,Waterloo,Holborn,2357.7097844713367
+Bank and Monument,Waterloo,Embankment,2509.75009478051
+Bank and Monument,Waterloo,Angel,2548.059967064731
+Bank and Monument,Waterloo,Covent Garden,2558.626690881282
+Bank and Monument,Waterloo,Bethnal Green,2565.5432966036983
+Bank and Monument,Waterloo,Rotherhithe,2740.5801293461104
+Bank and Monument,Waterloo,Charing Cross,2827.2715722033886
+Bank and Monument,Waterloo,Russell Square,2835.0821301935835
+Bank and Monument,Waterloo,Leicester Square,2856.4073937518606
+Bank and Monument,Waterloo,Kennington,2884.6540326033514
+Bank and Monument,Waterloo,Westminster,2957.2024094747017
+Bank and Monument,Waterloo,Stepney Green,3014.8801908200385
+Bank and Monument,Waterloo,Tottenham Court Road,3059.660547827278
+Bank and Monument,Waterloo,Cambridge Heath,3060.7712404311865
+Bank and Monument,Waterloo,Canada Water,3069.7694882907003
+Bank and Monument,Waterloo,Haggerston,3091.6999839017944
+Bank and Monument,Waterloo,Piccadilly Circus,3207.526512757488
+Bank and Monument,Waterloo,King's Cross St. Pancras,3212.2768193578177
+Bank and Monument,Waterloo,Limehouse,3309.309512453718
+Bank and Monument,Waterloo,Goodge Street,3392.2819530247707
+Bank and Monument,Waterloo,Surrey Quays,3465.395823399089
+Bank and Monument,Waterloo,St. James's Park,3494.797915651015
+Bank and Monument,Waterloo,Euston Square,3667.168335091409
+Bank and Monument,Waterloo,Euston,3758.0469319801355
+Bank and Monument,Waterloo,Warren Street,3786.572089600568
+Bank and Monument,Waterloo,Oval,3791.801711029614
+Bank and Monument,Waterloo,Oxford Circus,3814.158595377473
+Bank and Monument,Waterloo,London Fields,3823.194622290952
+Bank and Monument,Waterloo,Dalston Junction,3879.9142162208286
+Bank and Monument,Waterloo,Vauxhall,3908.7257240387503
+Bank and Monument,Waterloo,Green Park,3919.5872664079875
+Bank and Monument,Waterloo,Caledonian Road & Barnsbury,3991.4829880776197
+Bank and Monument,Waterloo,Highbury & Islington,3999.4119898952213
+Bank and Monument,Waterloo,Mile End,4020.6749851520303
+Bank and Monument,Waterloo,Canonbury,4082.1846623970787
+Bank and Monument,Waterloo,Pimlico,4086.966946357395
+Bank and Monument,Waterloo,Dalston Kingsland,4088.2523958249412
+Bank and Monument,Waterloo,Great Portland Street,4135.44342734036
+Bank and Monument,Waterloo,Westferry,4218.875336168759
+Bank and Monument,Waterloo,Bond Street,4247.294365008764
+Bank and Monument,Waterloo,Victoria,4256.81342436955
+Bank and Monument,Waterloo,Regent's Park,4292.790177864649
+Bank and Monument,Waterloo,Mornington Crescent,4327.079879763771
+Bank and Monument,Waterloo,Hackney Central,4409.560377906703
+Bank and Monument,Waterloo,Hackney Downs,4493.625599832419
+Bank and Monument,Waterloo,Nine Elms,4567.248691998517
+Bank and Monument,Waterloo,Caledonian Road,4569.3512400934405
+Bank and Monument,Waterloo,Bow Road,4638.404448327018
+Bank and Monument,Waterloo,Hyde Park Corner,4639.148038236169
+Bank and Monument,Waterloo,Heron Quays,4681.614743148928
+Bank and Monument,Waterloo,West India Quay,4684.202632986211
+Bank and Monument,Waterloo,Queens Road Peckham,4731.121910057766
+Bank and Monument,Waterloo,Canary Wharf,4811.980842158228
+Bank and Monument,Waterloo,Holloway Road,4853.84969742634
+Bank and Monument,Waterloo,Camden Town,4853.881634412539
+Bank and Monument,Waterloo,Baker Street,4868.247122315172
+Bank and Monument,Waterloo,Poplar,4874.4668523162645
+Bank and Monument,Waterloo,Peckham Rye,4892.233813866412
+Bank and Monument,Waterloo,Denmark Hill,4892.752540343097
+Bank and Monument,Waterloo,Marble Arch,4893.90037611641
+Bank and Monument,Waterloo,Camden Road,4906.109165936121
+Bank and Monument,Waterloo,Bow Church,4927.240333834848
+Bank and Monument,Waterloo,Homerton,4979.171267419733
+Bank and Monument,Waterloo,Devons Road,4983.214973682075
+Bank and Monument,Waterloo,Stockwell,5070.097095408685
+Bank and Monument,Waterloo,Langdon Park,5095.1737640056745
+Bank and Monument,Waterloo,South Quay,5121.353005764149
+Bank and Monument,Waterloo,All Saints,5159.147172620019
+Bank and Monument,Waterloo,Knightsbridge,5216.475234311488
+Bank and Monument,Waterloo,New Cross Gate,5230.844339785524
+Bank and Monument,Waterloo,Sloane Square,5281.939270365521
+Bank and Monument,Waterloo,Arsenal,5282.294825546547
+Bank and Monument,Waterloo,Battersea Power Station,5305.907334441596
+Bank and Monument,Waterloo,Rectory Road,5337.214179881384
+Bank and Monument,Waterloo,Crossharbour,5375.527303975839
+Bank and Monument,Waterloo,Marylebone,5384.280105881693
+Bank and Monument,Waterloo,Bromley-by-Bow,5442.743702760559
+Bank and Monument,Waterloo,New Cross,5494.848865921001
+Bank and Monument,Waterloo,Mudchute,5517.225284986017
+Bank and Monument,Waterloo,Hackney Wick,5561.612603011494
+Bank and Monument,Waterloo,Blackwall,5582.11362159317
+Bank and Monument,Waterloo,Kentish Town,5634.710854320695
+Bank and Monument,Waterloo,Battersea Park,5637.917738967198
+Bank and Monument,Waterloo,Kentish Town West,5664.520741081345
+Bank and Monument,Waterloo,Pudding Mill Lane,5665.204872835808
+Bank and Monument,Waterloo,Edgware Road,5749.5466460460975
+Bank and Monument,Waterloo,Chalk Farm,5810.75003081627
+Bank and Monument,Waterloo,Brixton,5831.12142773315
+Bank and Monument,Waterloo,Wandsworth Road,5894.939723635554
+Bank and Monument,Waterloo,Clapton,5902.871151266102
+Bank and Monument,Waterloo,East India,5915.24305066266
+Bank and Monument,Waterloo,Stoke Newington,5975.151524444313
+Bank and Monument,Waterloo,Finsbury Park,5987.143823579146
+Bank and Monument,Waterloo,Island Gardens,5990.757089206966
+Bank and Monument,Waterloo,Clapham North,6006.444979478792
+Bank and Monument,Waterloo,Clapham High Street,6056.268235282485
+Bank and Monument,Waterloo,Lancaster Gate,6092.978999113323
+Bank and Monument,Waterloo,Tufnell Park,6103.24541359974
+Bank and Monument,Waterloo,Deptford Bridge,6184.116758466463
+Bank and Monument,Waterloo,Paddington,6217.357070120353
+Bank and Monument,Waterloo,Greenwich,6268.157126445837
+Bank and Monument,Waterloo,South Kensington,6270.134408808851
+Bank and Monument,Waterloo,Cutty Sark,6304.693876733477
+Bank and Monument,Waterloo,Brockley,6318.17442714314
+Bank and Monument,Waterloo,Star Lane,6421.930279026854
+Bank and Monument,Waterloo,Upper Holloway,6430.213433766862
+Bank and Monument,Waterloo,North Greenwich,6474.508617082169
+Bank and Monument,Waterloo,Manor House,6520.471313194316
+Bank and Monument,Waterloo,St. John's Wood,6523.971067584077
+Bank and Monument,Waterloo,Clapham Common,6579.027359502831
+Bank and Monument,Waterloo,Stratford International,6607.841205370227
+Bank and Monument,Waterloo,Gospel Oak,6608.078833173248
+Bank and Monument,Waterloo,Canning Town,6627.569614758818
+Bank and Monument,Waterloo,West Ham,6633.449626499788
+Bank and Monument,Waterloo,Stratford,6637.169445380813
+Bank and Monument,Waterloo,Stratford High Street,6674.958392175453
+Bank and Monument,Waterloo,Abbey Road,6698.160858099194
+Bank and Monument,Waterloo,Archway,6773.107945491819
+Bank and Monument,Waterloo,Warwick Avenue,6821.452408334943
+Bank and Monument,Waterloo,Belsize Park,6840.746071308803
+Bank and Monument,Waterloo,Elverson Road,6851.334602391673
+Bank and Monument,Waterloo,Crouch Hill,6897.019587064076
+Bank and Monument,Waterloo,Queensway,6934.190444046684
+Bank and Monument,Waterloo,Gloucester Road,6956.393908031471
+Bank and Monument,Waterloo,Stamford Hill,6970.299496478288
+Bank and Monument,Waterloo,Bayswater,6973.848767276064
+Bank and Monument,Waterloo,Swiss Cottage,6981.402592317258
+Bank and Monument,Waterloo,Royal Oak,7026.2794888528615
+Bank and Monument,Waterloo,Maida Vale,7106.601017608107
+Bank and Monument,Waterloo,South Hampstead,7129.6573399297695
+Bank and Monument,Waterloo,Hampstead Heath,7229.271451322004
+Bank and Monument,Waterloo,Harringay Green Lanes,7278.962946545229
+Bank and Monument,Waterloo,Royal Victoria,7316.205233172392
+Bank and Monument,Waterloo,Lewisham,7386.416023652178
+Bank and Monument,Waterloo,High Street Kensington,7414.736307230435
+Bank and Monument,Waterloo,Honor Oak Park,7500.714225774763
+Bank and Monument,Waterloo,Plaistow,7516.79120500624
+Bank and Monument,Waterloo,Maryland,7518.640151968704
+Bank and Monument,Waterloo,Leyton,7538.676407395918
+Bank and Monument,Waterloo,Notting Hill Gate,7554.278044126223
+Bank and Monument,Waterloo,Finchley Road,7581.185405540263
+Bank and Monument,Waterloo,West Silvertown,7669.192102817009
+Bank and Monument,Waterloo,South Tottenham,7683.244727761026
+Bank and Monument,Waterloo,Earl's Court,7762.607727435749
+Bank and Monument,Waterloo,Kilburn High Road,7763.9074224264
+Bank and Monument,Waterloo,Imperial Wharf,7811.757287167725
+Bank and Monument,Waterloo,Clapham South,7817.325819157539
+Bank and Monument,Waterloo,Kilburn Park,7839.138973259071
+Bank and Monument,Waterloo,Clapham Junction,7889.390320079876
+Bank and Monument,Waterloo,Custom House,7910.30280791474
+Bank and Monument,Waterloo,Finchley Road & Frognal,7914.833060510476
+Bank and Monument,Waterloo,Westbourne Park,7982.466546300664
+Bank and Monument,Waterloo,Seven Sisters,7983.578708293917
+Bank and Monument,Waterloo,Hampstead,7996.97439851915
+Bank and Monument,Waterloo,West Brompton,8009.429690312407
+Bank and Monument,Waterloo,West Hampstead,8199.462632597957
+Bank and Monument,Waterloo,Holland Park,8227.84517581246
+Bank and Monument,Waterloo,Fulham Broadway,8293.177469618025
+Bank and Monument,Waterloo,Highgate,8338.159755937952
+Bank and Monument,Waterloo,Forest Hill,8398.777484521304
+Bank and Monument,Waterloo,Prince Regent,8403.218830360038
+Bank and Monument,Waterloo,Pontoon Dock,8407.678376643558
+Bank and Monument,Waterloo,Leyton Midland Road,8463.976004719425
+Bank and Monument,Waterloo,St James Street,8542.401736417181
+Bank and Monument,Waterloo,Queen's Park,8551.269485162242
+Bank and Monument,Waterloo,West Kensington,8573.287357159212
+Bank and Monument,Waterloo,Ladbroke Grove,8596.059610174401
+Bank and Monument,Waterloo,Kensington,8639.209114989178
+Bank and Monument,Waterloo,Tottenham Hale,8698.937348102425
+Bank and Monument,Waterloo,Leytonstone High Road,8755.75908022263
+Bank and Monument,Waterloo,Turnpike Lane,8766.64942085882
+Bank and Monument,Waterloo,Brondesbury,8780.150225029845
+Bank and Monument,Waterloo,Forest Gate,8783.940160580141
+Bank and Monument,Waterloo,Upton Park,8832.417446450505
+Bank and Monument,Waterloo,Walthamstow Queens Road,8891.960782760218
+Bank and Monument,Waterloo,Parsons Green,8896.197679151954
+Bank and Monument,Waterloo,Blackhorse Road,8908.125802122498
+Bank and Monument,Waterloo,Balham,8924.015111843295
+Bank and Monument,Waterloo,Wanstead Park,9033.346410071837
+Bank and Monument,Waterloo,Kilburn,9055.792512797323
+Bank and Monument,Waterloo,Latimer Road,9062.090416385066
+Bank and Monument,Waterloo,Shepherd's Bush,9087.552893738999
+Bank and Monument,Waterloo,Brondesbury Park,9092.965481511674
+Bank and Monument,Waterloo,Barons Court,9105.500826526226
+Bank and Monument,Waterloo,Leytonstone,9141.220854607407
+Bank and Monument,Waterloo,Bruce Grove,9153.599480415876
+Bank and Monument,Waterloo,Walthamstow Central,9201.643739790423
+Bank and Monument,Waterloo,Royal Albert,9243.199961381508
+Bank and Monument,Waterloo,London City Airport,9444.476579720811
+Bank and Monument,Waterloo,Wood Lane,9466.823535594958
+Bank and Monument,Waterloo,White City,9510.63881017075
+Bank and Monument,Waterloo,Kensal Rise,9546.821023371438
+Bank and Monument,Waterloo,Wood Green,9613.415368326103
+Bank and Monument,Waterloo,Shepherd's Bush Market,9675.625870264992
+Bank and Monument,Waterloo,Sydenham,9713.671523552479
+Bank and Monument,Waterloo,Hammersmith,9732.986303350292
+Bank and Monument,Waterloo,Goldhawk Road,9736.667938473169
+Bank and Monument,Waterloo,Putney Bridge,9739.555115276464
+Bank and Monument,Waterloo,Kensal Green,9741.718178079638
+Bank and Monument,Waterloo,Tooting Bec,9884.19969295929
+Bank and Monument,Waterloo,Beckton Park,9887.6472933181
+Bank and Monument,Waterloo,East Finchley,9978.233176480015
+Bank and Monument,Waterloo,Golders Green,9986.96710376441
+Bank and Monument,Waterloo,Woodgrange Park,10037.796175025716
+Bank and Monument,Waterloo,East Ham,10130.703027683096
+Bank and Monument,Waterloo,Wood Street,10170.960317711459
+Bank and Monument,Waterloo,Willesden Green,10207.428326413194
+Bank and Monument,Waterloo,Manor Park,10268.879080849807
+Bank and Monument,Waterloo,Beckton,10304.362985363376
+Bank and Monument,Waterloo,White Hart Lane,10335.642433962732
+Bank and Monument,Waterloo,East Putney,10423.190212849626
+Bank and Monument,Waterloo,King George V,10441.331428099526
+Bank and Monument,Waterloo,Ravenscourt Park,10497.766169310291
+Bank and Monument,Waterloo,Cyprus,10512.913609316132
+Bank and Monument,Waterloo,Crystal Palace,10530.085413184594
+Bank and Monument,Waterloo,Penge West,10691.785194822387
+Bank and Monument,Waterloo,Wanstead,10708.588596058667
+Bank and Monument,Waterloo,Snaresbrook,10735.847873792716
+Bank and Monument,Waterloo,Bounds Green,10863.721823872364
+Bank and Monument,Waterloo,Tooting Broadway,10938.23594921997
+Bank and Monument,Waterloo,Willesden Junction,11041.8149442641
+Bank and Monument,Waterloo,Gallions Reach,11051.860275260236
+Bank and Monument,Waterloo,Southfields,11118.112011216885
+Bank and Monument,Waterloo,East Acton,11131.846218490022
+Bank and Monument,Waterloo,Woolwich Arsenal,11150.581272494785
+Bank and Monument,Waterloo,Stamford Brook,11166.426235218749
+Bank and Monument,Waterloo,Anerley,11209.821067152427
+Bank and Monument,Waterloo,Brent Cross,11322.269435533626
+Bank and Monument,Waterloo,Dollis Hill,11435.00214459009
+Bank and Monument,Waterloo,Silver Street,11512.735685668993
+Bank and Monument,Waterloo,Wimbledon Park,11639.566326844995
+Bank and Monument,Waterloo,Redbridge,11656.36245506709
+Bank and Monument,Waterloo,Turnham Green,11757.881462185796
+Bank and Monument,Waterloo,South Woodford,11922.139960283856
+Bank and Monument,Waterloo,North Acton,12029.038661396187
+Bank and Monument,Waterloo,Arnos Grove,12035.489211625698
+Bank and Monument,Waterloo,Barking,12072.30258018071
+Bank and Monument,Waterloo,Ilford,12095.504806211382
+Bank and Monument,Waterloo,Harlesden,12140.528246371832
+Bank and Monument,Waterloo,Acton Central,12185.534117023859
+Bank and Monument,Waterloo,Colliers Wood,12211.18942102293
+Bank and Monument,Waterloo,Neasden,12211.442453629055
+Bank and Monument,Waterloo,Finchley Central,12231.780912583017
+Bank and Monument,Waterloo,Highams Park,12347.02830774378
+Bank and Monument,Waterloo,Hendon Central,12448.343818388012
+Bank and Monument,Waterloo,Edmonton Green,12682.358579063246
+Bank and Monument,Waterloo,Chiswick Park,12699.61283182041
+Bank and Monument,Waterloo,South Acton,12761.738928255
+Bank and Monument,Waterloo,Norwood Junction,12820.734179981175
+Bank and Monument,Waterloo,Gants Hill,12850.124771115405
+Bank and Monument,Waterloo,West Finchley,12894.30466602994
+Bank and Monument,Waterloo,South Wimbledon,12998.199101668111
+Bank and Monument,Waterloo,Wimbledon,13001.634105575275
+Bank and Monument,Waterloo,Gunnersbury,13250.952300843841
+Bank and Monument,Waterloo,Upney,13304.245818380728
+Bank and Monument,Waterloo,Acton Town,13407.884007232971
+Bank and Monument,Waterloo,West Acton,13428.739575761185
+Bank and Monument,Waterloo,Woodford,13461.715710478027
+Bank and Monument,Waterloo,Stonebridge Park,13536.546601967219
+Bank and Monument,Waterloo,Woodside Park,13584.940748197721
+Bank and Monument,Waterloo,Southgate,13661.947686191716
+Bank and Monument,Waterloo,Mill Hill East,13667.447303412328
+Bank and Monument,Waterloo,Park Royal,13736.649720853518
+Bank and Monument,Waterloo,Ealing Common,13941.04661573451
+Bank and Monument,Waterloo,North Ealing,13975.965323084829
+Bank and Monument,Waterloo,Seven Kings,14031.359408190587
+Bank and Monument,Waterloo,Newbury Park,14181.3729388528
+Bank and Monument,Waterloo,Kew Gardens,14267.092497519285
+Bank and Monument,Waterloo,Morden,14311.378310510296
+Bank and Monument,Waterloo,Bush Hill Park,14414.31003720918
+Bank and Monument,Waterloo,Hanger Lane,14432.217338931465
+Bank and Monument,Waterloo,Wembley Park,14547.817890030186
+Bank and Monument,Waterloo,Colindale,14579.03281646658
+Bank and Monument,Waterloo,Totteridge & Whetstone,14610.407481482353
+Bank and Monument,Waterloo,Barkingside,14689.912308020135
+Bank and Monument,Waterloo,Roding Valley,14804.158939574807
+Bank and Monument,Waterloo,Ealing Broadway,14868.887401300806
+Bank and Monument,Waterloo,West Croydon,14873.713329763781
+Bank and Monument,Waterloo,Goodmayes,14986.76247745674
+Bank and Monument,Waterloo,Alperton,15052.22240819884
+Bank and Monument,Waterloo,Chingford,15069.028965260732
+Bank and Monument,Waterloo,Wembley Central,15111.744422415059
+Bank and Monument,Waterloo,Becontree,15220.175342185541
+Bank and Monument,Waterloo,South Ealing,15303.442997461158
+Bank and Monument,Waterloo,Oakwood,15352.210675970095
+Bank and Monument,Waterloo,Southbury,15377.801980196336
+Bank and Monument,Waterloo,Fairlop,15496.154825663292
+Bank and Monument,Waterloo,Kingsbury,15528.661979666025
+Bank and Monument,Waterloo,Enfield Town,15565.522552921053
+Bank and Monument,Waterloo,Buckhurst Hill,15709.943215659532
+Bank and Monument,Waterloo,Northfields,15736.352930811641
+Bank and Monument,Waterloo,Richmond,15810.100792723451
+Bank and Monument,Waterloo,Burnt Oak,15866.751764668094
+Bank and Monument,Waterloo,Preston Road,15880.011573184303
+Bank and Monument,Waterloo,North Wembley,16026.80086701613
+Bank and Monument,Waterloo,Cockfosters,16098.684297806105
+Bank and Monument,Waterloo,Hainault,16156.213658171358
+Bank and Monument,Waterloo,Chadwell Heath,16246.291789760036
+Bank and Monument,Waterloo,Chigwell,16265.619305138573
+Bank and Monument,Waterloo,Sudbury Town,16423.70410232277
+Bank and Monument,Waterloo,Queensbury,16534.280843943638
+Bank and Monument,Waterloo,Boston Manor,16578.90521494973
+Bank and Monument,Waterloo,Perivale,16618.03703764506
+Bank and Monument,Waterloo,Dagenham Heathway,16638.820990003896
+Bank and Monument,Waterloo,South Kenton,16639.45875991474
+Bank and Monument,Waterloo,Grange Hill,16785.734543169747
+Bank and Monument,Waterloo,High Barnet,17142.05217043659
+Bank and Monument,Waterloo,Edgware,17277.829047769614
+Bank and Monument,Waterloo,Loughton,17446.578879394077
+Bank and Monument,Waterloo,Northwick Park,17603.31682620047
+Bank and Monument,Waterloo,Kenton,17675.18229164176
+Bank and Monument,Waterloo,Canons Park,17885.78665683682
+Bank and Monument,Waterloo,Dagenham East,17913.510743831444
+Bank and Monument,Waterloo,Sudbury Hill,18001.617002988052
+Bank and Monument,Waterloo,Turkey Street,18072.955774171332
+Bank and Monument,Waterloo,Greenford,18173.698738238923
+Bank and Monument,Waterloo,Osterley,18715.356142824738
+Bank and Monument,Waterloo,Harrow-on-the-Hill,18810.437650686898
+Bank and Monument,Waterloo,Debden,18968.414151623085
+Bank and Monument,Waterloo,Stanmore,19127.98349306461
+Bank and Monument,Waterloo,Hounslow East,19170.08968349632
+Bank and Monument,Waterloo,South Harrow,19278.795077739996
+Bank and Monument,Waterloo,Harrow & Wealdstone,19375.969025820425
+Bank and Monument,Waterloo,Hounslow Central,19902.019825877465
+Bank and Monument,Waterloo,West Harrow,19934.12705276761
+Bank and Monument,Waterloo,Northolt,19956.8496322338
+Bank and Monument,Waterloo,Romford,20039.08214107252
+Bank and Monument,Waterloo,Elm Park,20198.343017413874
+Bank and Monument,Waterloo,Theobalds Grove,20327.34764194323
+Bank and Monument,Waterloo,North Harrow,20750.679891819476
+Bank and Monument,Waterloo,Rayners Lane,20904.463905975615
+Bank and Monument,Waterloo,Headstone Lane,21200.649148109685
+Bank and Monument,Waterloo,Hounslow West,21206.946025264777
+Bank and Monument,Waterloo,Cheshunt,21667.5464870338
+Bank and Monument,Waterloo,Gidea Park,21720.396413602422
+Bank and Monument,Waterloo,Hornchurch,21729.340319725754
+Bank and Monument,Waterloo,Theydon Bois,22127.232583027973
+Bank and Monument,Waterloo,South Ruislip,22208.36330169956
+Bank and Monument,Waterloo,Pinner,22236.238776398153
+Bank and Monument,Waterloo,Emerson Park,22245.439871381073
+Bank and Monument,Waterloo,Hatch End,22304.23847745177
+Bank and Monument,Waterloo,Eastcote,22646.893662269238
+Bank and Monument,Waterloo,Upminster Bridge,22927.36890182691
+Bank and Monument,Waterloo,Ruislip Gardens,23065.541712097103
+Bank and Monument,Waterloo,Ruislip Manor,23548.76820873964
+Bank and Monument,Waterloo,Hatton Cross,23856.376243222145
+Bank and Monument,Waterloo,Harold Wood,23957.337016017653
+Bank and Monument,Waterloo,Ruislip,24103.768975207207
+Bank and Monument,Waterloo,Upminster,24189.404489216784
+Bank and Monument,Waterloo,Northwood Hills,24364.202772801884
+Bank and Monument,Waterloo,Carpenders Park,24390.566612045008
+Bank and Monument,Waterloo,Epping,24611.259791010794
+Bank and Monument,Waterloo,West Ruislip,25125.810970047136
+Bank and Monument,Waterloo,Ickenham,25221.816323597046
+Bank and Monument,Waterloo,Bushey,25436.096576200034
+Bank and Monument,Waterloo,Heathrow Terminal 4,25568.906149938022
+Bank and Monument,Waterloo,Hillingdon,25593.711103153233
+Bank and Monument,Waterloo,Northwood,25774.027389706305
+Bank and Monument,Waterloo,Heathrow Terminals 2 & 3,25905.67823649385
+Bank and Monument,Waterloo,Watford High Street,26254.38924171962
+Bank and Monument,Waterloo,Watford Junction,27214.372421623226
+Bank and Monument,Waterloo,Moor Park,27253.100868229387
+Bank and Monument,Waterloo,Uxbridge,27398.452733188326
+Bank and Monument,Waterloo,Watford,27999.857704218615
+Bank and Monument,Waterloo,Heathrow Terminal 5,28309.77813752719
+Bank and Monument,Waterloo,Croxley,28783.806376834276
+Bank and Monument,Waterloo,Brentwood,29120.751330456478
+Bank and Monument,Waterloo,Rickmansworth,30322.50684788621
+Bank and Monument,Waterloo,Shenfield,31856.636601404778
+Bank and Monument,Waterloo,Chorleywood,33789.51042934952
+Bank and Monument,Waterloo,Chalfont & Latimer,37107.1895701752
+Bank and Monument,Waterloo,Amersham,40354.932492554166
+Bank and Monument,Waterloo,Chesham,42155.199982033024

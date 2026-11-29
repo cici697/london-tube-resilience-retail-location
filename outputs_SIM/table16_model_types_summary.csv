@@ -1,0 +1,5 @@
+model_type,general_form,constraint,typical_application
+Unconstrained,T_ij = k * O_i * D_j * f(c_ij),No row or column totals fixed,General interaction where neither origin nor destination totals must be preserved
+Production-constrained,T_ij = O_i * [D_j^alpha * exp(-beta*c_ij)] / sum_j[D_j^alpha * exp(-beta*c_ij)],Origin totals fixed,Retail/customer choice from residential origins
+Attraction-constrained,T_ij = D_j * [O_i * f(c_ij)] / sum_i[O_i * f(c_ij)],Destination totals fixed,Applications where destination inflows are known
+Doubly constrained,T_ij = A_i * O_i * B_j * D_j * f(c_ij),Both origin and destination totals fixed,"Commuting, migration, and fully balanced flow systems"

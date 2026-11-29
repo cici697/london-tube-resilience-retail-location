@@ -1,0 +1,11 @@
+step,Degree_removed,Betweenness_removed,Closeness_removed
+1,Stratford,Stratford,Green Park
+2,Bank and Monument,King's Cross St. Pancras,King's Cross St. Pancras
+3,King's Cross St. Pancras,Waterloo,Waterloo
+4,Baker Street,Bank and Monument,Bank and Monument
+5,Canning Town,Canada Water,West Hampstead
+6,Green Park,West Hampstead,Canada Water
+7,Earl's Court,Earl's Court,Stratford
+8,Waterloo,Shepherd's Bush,Earl's Court
+9,Turnham Green,Euston,Shepherd's Bush
+10,Willesden Junction,Baker Street,Oxford Circus

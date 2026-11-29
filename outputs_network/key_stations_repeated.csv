@@ -1,0 +1,16 @@
+removed_node,times_selected,methods
+Bank and Monument,3,"Betweenness, Closeness, Degree"
+Earl's Court,3,"Betweenness, Closeness, Degree"
+King's Cross St. Pancras,3,"Betweenness, Closeness, Degree"
+Stratford,3,"Betweenness, Closeness, Degree"
+Waterloo,3,"Betweenness, Closeness, Degree"
+Baker Street,2,"Betweenness, Degree"
+Canada Water,2,"Betweenness, Closeness"
+Green Park,2,"Closeness, Degree"
+Shepherd's Bush,2,"Betweenness, Closeness"
+West Hampstead,2,"Betweenness, Closeness"
+Canning Town,1,Degree
+Euston,1,Betweenness
+Oxford Circus,1,Closeness
+Turnham Green,1,Degree
+Willesden Junction,1,Degree

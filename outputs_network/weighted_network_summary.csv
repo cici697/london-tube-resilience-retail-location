@@ -1,0 +1,4 @@
+measure,top_station,top_value
+Weighted degree (strength),Bank and Monument,646117.0
+Weighted betweenness (scaled cost),Green Park,0.5639097744360902
+Weighted closeness (scaled cost),Green Park,0.008222544441205938

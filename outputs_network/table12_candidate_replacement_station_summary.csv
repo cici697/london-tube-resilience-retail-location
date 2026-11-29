@@ -1,0 +1,2 @@
+closed_origin_station,target_destination_station,number_of_candidate_replacement_stations,selection_rule,nearest_examples_by_euclidean_distance
+Bank and Monument,Waterloo,399,Stations still connected to the target destination after removing the origin station,"Cannon Street, Mansion House, Moorgate, Liverpool Street, Tower Hill"

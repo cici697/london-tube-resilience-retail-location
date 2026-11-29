@@ -1,0 +1,11 @@
+rank,station,degree_centrality
+1,Stratford,0.0225
+2,Bank and Monument,0.02
+3,King's Cross St. Pancras,0.0175
+4,Baker Street,0.0175
+5,West Ham,0.015
+6,Oxford Circus,0.015
+7,Earl's Court,0.015
+8,Canning Town,0.015
+9,Liverpool Street,0.015
+10,Waterloo,0.015

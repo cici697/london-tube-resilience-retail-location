@@ -1,0 +1,11 @@
+rank,degree_station,degree_centrality,betweenness_station,betweenness_centrality,closeness_station,closeness_centrality
+1,Stratford,0.0225,Stratford,0.297846,Green Park,0.114778
+2,Bank and Monument,0.02,Bank and Monument,0.290489,Bank and Monument,0.113572
+3,King's Cross St. Pancras,0.0175,Liverpool Street,0.270807,King's Cross St. Pancras,0.113443
+4,Baker Street,0.0175,King's Cross St. Pancras,0.255307,Westminster,0.112549
+5,West Ham,0.015,Waterloo,0.243921,Waterloo,0.112265
+6,Oxford Circus,0.015,Green Park,0.215835,Oxford Circus,0.111204
+7,Earl's Court,0.015,Euston,0.208324,Bond Street,0.110988
+8,Canning Town,0.015,Westminster,0.203335,Farringdon,0.110742
+9,Liverpool Street,0.015,Baker Street,0.191568,Angel,0.110742
+10,Waterloo,0.015,Finchley Road,0.165085,Moorgate,0.110314

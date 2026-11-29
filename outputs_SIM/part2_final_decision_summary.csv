@@ -1,0 +1,6 @@
+criterion,preferred_location,evidence
+2.1 minimum-size scenario,A,"A flow = 1359.03, B flow = 1096.92"
+2.1 maximum-size scenario,A,"A flow = 2132.80, B flow = 1724.27"
+2.2 transport-cost shock,A,"A remains preferred under higher transport cost, and the A-B gap becomes larger."
+beta sensitivity check,A,"A remains preferred under 0.75x, 1.00x, and 1.50x beta for both size assumptions."
+2.3 15-minute walking accessibility,B,"A accessible pop = 4517, B accessible pop = 6589"

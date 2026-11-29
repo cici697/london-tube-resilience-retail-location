@@ -1,0 +1,2 @@
+closed_origin_station,target_destination_station,best_replacement_station,euclidean_distance_m,walking_distance_m,walking_time_min
+Bank and Monument,Waterloo,Cannon Street,221.41,405.4,4.83

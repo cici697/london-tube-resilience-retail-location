@@ -1,0 +1,8 @@
+metric,value
+best_alpha,0.2
+best_beta,5e-05
+RMSE,4.1150580432223425
+MAE,1.401491975109893
+R2,0.11871258507031224
+observed_total_flow,80604.0
+predicted_total_flow,80604.0
